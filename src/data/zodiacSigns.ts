@@ -1,0 +1,193 @@
+import { ZodiacSign } from "../types/divination";
+
+export const ZODIAC_SIGNS: ZodiacSign[] = [
+  {
+    id: "aries",
+    viName: "Bạch Dương",
+    latinName: "Aries",
+    dateRange: "21/03 – 19/04",
+    element: "Lửa",
+    modality: "Thống Lĩnh",
+    ruler: "Sao Hỏa",
+    startMonth: 3,
+    startDay: 21,
+    endMonth: 4,
+    endDay: 19,
+    traits: "Tiên phong, quyết đoán, giàu nhiệt huyết và tinh thần khai phá.",
+  },
+  {
+    id: "taurus",
+    viName: "Kim Ngưu",
+    latinName: "Taurus",
+    dateRange: "20/04 – 20/05",
+    element: "Đất",
+    modality: "Kiên Định",
+    ruler: "Sao Kim",
+    startMonth: 4,
+    startDay: 20,
+    endMonth: 5,
+    endDay: 20,
+    traits: "Bền bỉ, thực tế, tinh tế trong thẩm mỹ và trọng giá trị lâu dài.",
+  },
+  {
+    id: "gemini",
+    viName: "Song Tử",
+    latinName: "Gemini",
+    dateRange: "21/05 – 20/06",
+    element: "Khí",
+    modality: "Linh Hoạt",
+    ruler: "Sao Thủy",
+    startMonth: 5,
+    startDay: 21,
+    endMonth: 6,
+    endDay: 20,
+    traits: "Hoạt bát, đa góc nhìn, tiếp thu nhanh và giao tiếp sắc sảo.",
+  },
+  {
+    id: "cancer",
+    viName: "Cự Giải",
+    latinName: "Cancer",
+    dateRange: "21/06 – 22/07",
+    element: "Nước",
+    modality: "Thống Lĩnh",
+    ruler: "Mặt Trăng",
+    startMonth: 6,
+    startDay: 21,
+    endMonth: 7,
+    endDay: 22,
+    traits: "Sâu sắc, giàu trực giác, che chở gia đình và giàu lòng trắc ẩn.",
+  },
+  {
+    id: "leo",
+    viName: "Sư Tử",
+    latinName: "Leo",
+    dateRange: "23/07 – 22/08",
+    element: "Lửa",
+    modality: "Kiên Định",
+    ruler: "Mặt Trời",
+    startMonth: 7,
+    startDay: 23,
+    endMonth: 8,
+    endDay: 22,
+    traits: "Hào sảng, tỏa sáng tự nhiên, trung thành và giàu bản lĩnh dẫn dắt.",
+  },
+  {
+    id: "virgo",
+    viName: "Xử Nữ",
+    latinName: "Virgo",
+    dateRange: "23/08 – 22/09",
+    element: "Đất",
+    modality: "Linh Hoạt",
+    ruler: "Sao Thủy",
+    startMonth: 8,
+    startDay: 23,
+    endMonth: 9,
+    endDay: 22,
+    traits: "Tỉ mỉ, phân tích chuẩn xác, cầu toàn và tận tâm trong từng chi tiết.",
+  },
+  {
+    id: "libra",
+    viName: "Thiên Bình",
+    latinName: "Libra",
+    dateRange: "23/09 – 22/10",
+    element: "Khí",
+    modality: "Thống Lĩnh",
+    ruler: "Sao Kim",
+    startMonth: 9,
+    startDay: 23,
+    endMonth: 10,
+    endDay: 22,
+    traits: "Hài hòa, công tâm, ngoại giao khéo léo và yêu cái đẹp cân đối.",
+  },
+  {
+    id: "scorpio",
+    viName: "Bọ Cạp",
+    latinName: "Scorpio",
+    dateRange: "23/10 – 21/11",
+    element: "Nước",
+    modality: "Kiên Định",
+    ruler: "Sao Diêm Vương",
+    startMonth: 10,
+    startDay: 23,
+    endMonth: 11,
+    endDay: 21,
+    traits: "Nội lực thâm sâu, kiên cường tái sinh, trực giác sắc bén và chung thủy.",
+  },
+  {
+    id: "sagittarius",
+    viName: "Nhân Mã",
+    latinName: "Sagittarius",
+    dateRange: "22/11 – 21/12",
+    element: "Lửa",
+    modality: "Linh Hoạt",
+    ruler: "Sao Mộc",
+    startMonth: 11,
+    startDay: 22,
+    endMonth: 12,
+    endDay: 21,
+    traits: "Phóng khoáng, khát khao tri thức, lạc quan và tầm nhìn rộng mở.",
+  },
+  {
+    id: "capricorn",
+    viName: "Ma Kết",
+    latinName: "Capricorn",
+    dateRange: "22/12 – 19/01",
+    element: "Đất",
+    modality: "Thống Lĩnh",
+    ruler: "Sao Thổ",
+    startMonth: 12,
+    startDay: 22,
+    endMonth: 1,
+    endDay: 19,
+    traits: "Kỷ luật, bền chí leo đỉnh cao, trách nhiệm và chiến lược dài hạn.",
+  },
+  {
+    id: "aquarius",
+    viName: "Bảo Bình",
+    latinName: "Aquarius",
+    dateRange: "20/01 – 18/02",
+    element: "Khí",
+    modality: "Kiên Định",
+    ruler: "Sao Thiên Vương",
+    startMonth: 1,
+    startDay: 20,
+    endMonth: 2,
+    endDay: 18,
+    traits: "Độc lập, tư duy đột phá, nhân văn và luôn đi trước thời đại.",
+  },
+  {
+    id: "pisces",
+    viName: "Song Ngư",
+    latinName: "Pisces",
+    dateRange: "19/02 – 20/03",
+    element: "Nước",
+    modality: "Linh Hoạt",
+    ruler: "Sao Hải Vương",
+    startMonth: 2,
+    startDay: 19,
+    endMonth: 3,
+    endDay: 20,
+    traits: "Bay bổng, thấu cảm sâu sắc, giàu chất nghệ thuật và tâm linh.",
+  },
+];
+
+export function findZodiacByDate(dateString: string): ZodiacSign | null {
+  const parts = dateString.split("-").map(Number);
+  if (parts.length !== 3 || parts.some(Number.isNaN)) return null;
+  const month = parts[1];
+  const day = parts[2];
+
+  for (const sign of ZODIAC_SIGNS) {
+    if (sign.startMonth === 12 && sign.endMonth === 1) {
+      if ((month === 12 && day >= sign.startDay) || (month === 1 && day <= sign.endDay)) {
+        return sign;
+      }
+    } else if (
+      (month === sign.startMonth && day >= sign.startDay) ||
+      (month === sign.endMonth && day <= sign.endDay)
+    ) {
+      return sign;
+    }
+  }
+  return null;
+}

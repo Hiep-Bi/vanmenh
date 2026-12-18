@@ -1,0 +1,6 @@
+{
+  "name": "Thiên Cơ Các",
+  "description": "Ứng dụng huyền học và luận giải AI trực tuyến: quét ảnh chỉ tay và nhân tướng học bằng camera, rút bài Tarot, thần số học Pythagoras, 12 cung hoàng đạo và gieo quẻ Kinh Dịch.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
